@@ -1,0 +1,11 @@
+{
+	"id": "base-tag-trimmer",
+	"name": "Base Tag Trimmer",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Trims the tags in obsidian bases to its base tag",
+	"author": "Entenwilli",
+	"authorUrl": "https://fschwickerath.de",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
